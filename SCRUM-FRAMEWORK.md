@@ -17,3 +17,6 @@
 - Be able to **adapt**: the work and processes based on what the team observed.
 
 
+## 2. The Scrum Values: 
+> The Scrum Framework articulates a set of Scrum Values to help guide the work, actions and behavior of Scrum Team members. 
+
