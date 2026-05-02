@@ -1,4 +1,4 @@
-## 1. Empiricism: 
+## I. Empiricism: 
 > In scrum, empiricism is refer to **solving complex problems, or doing complex work**, can only be done using an **exploratory process** rather than relying on predetermined plans. 
 
 ![alt](https://1drv.ms/i/c/e9b7c72a1166b0f1/IQBjp9FiP5BUTqE8mAK2iFDkAVs7hXlkD8VOX_vdKLWxNRc?e=puE2B4)
@@ -17,7 +17,7 @@
 - Be able to **adapt**: the work and processes based on what the team observed.
 
 
-## 2. The Scrum Values: 
+## II. The Scrum Values: 
 > The Scrum Framework articulates a set of Scrum Values to help guide the work, actions and behavior of Scrum Team members. 
 
 # Scrum Values (The 5 Core Values of Scrum)
@@ -55,11 +55,11 @@ Every Scrum Team member should have the courage to:
 
 The Scrum Team should focus on:
 
-- **Creating value**
-- **What is currently most important**
-- **Completing work to Done**
-- **Achieving the Sprint Goal**
-- **Working toward the Product Goal**
+- Creating value
+- What is currently most important
+- Completing work to Done
+- Achieving the Sprint Goal
+- Working toward the Product Goal
 
 ### Avoid:
 - Excessive multitasking
@@ -85,12 +85,12 @@ Scrum encourages:
 Commitment in Scrum is not simply about making promises—it is about **dedication** to:
 
 ### Commitment to:
-- **Delivering Value**
-- **Quality**
-- **Working toward the Sprint Goal**
-- **Working toward the Product Goal**
-- **Using Empiricism**
-- **Supporting each other as a team**
+- Delivering Value
+- Quality
+- Working toward the Sprint Goal
+- Working toward the Product Goal
+- Using Empiricism
+- Supporting each other as a team
 
 ### Examples:
 - When a teammate is blocked, the team helps remove the blocker
@@ -189,3 +189,4 @@ The five Scrum Values directly support Empiricism:
 > **Commitment to goals**  
 > **Respect each other**  
 > **Openness about reality**
+
