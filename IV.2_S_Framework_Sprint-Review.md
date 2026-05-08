@@ -1,147 +1,167 @@
 ## Sprint Review
 
-**Sprint Review** là một buổi làm việc mang tính **hợp tác và tương tác** giữa **Scrum Team** và **stakeholders** nhằm:
+**Sprint Review** is a **collaborative working session** between the **Scrum Team** and **stakeholders** to:
 
-- **Kiểm tra (inspect)** kết quả đạt được trong Sprint
-- **Đánh giá tiến độ** hướng tới **Product Goal**
-- **Thích nghi (adapt)** kế hoạch cho tương lai để tạo ra nhiều giá trị hơn
+- **Inspect** the outcome of the Sprint  
+- **Evaluate progress** toward the **Product Goal**  
+- **Adapt future plans** to maximize value delivery  
 
-### Một sai lầm phổ biến
+### A Common Mistake
 
-Nhiều team biến Sprint Review thành một buổi **Product Owner trình bày kết quả Sprint cho stakeholders nghe** như một buổi báo cáo.
+A common mistake teams make is turning Sprint Review into a **presentation meeting**, where the **Product Owner presents completed work** to stakeholders as if delivering a status report.
 
-Điều này vô tình loại bỏ một trong những sức mạnh lớn nhất của Scrum:
+This removes one of Scrum’s most powerful advantages:
 
-> **Frequent stakeholder feedback** — nhận phản hồi thường xuyên từ stakeholders
+> **Frequent stakeholder feedback**
 
-Thay vào đó, Sprint Review nên là dịp để:
+Instead, Sprint Review should be treated as an opportunity for the **entire Scrum Team** and stakeholders to:
 
-- Toàn bộ **Scrum Team** cùng stakeholders **xem xét giá trị đã tạo ra**
-- **Thảo luận** về những gì đã học được
-- **Điều chỉnh kế hoạch tiếp theo** để tạo ra **nhiều giá trị hơn**
-
----
-
-## Chuẩn bị cho Sprint Review
-
-Việc chuẩn bị trước giúp Sprint Review hiệu quả hơn.
-
-### 1) Xác định nội dung sẽ review
-
-Team cần thống nhất:
-
-- Những hạng mục nào sẽ được trình bày
-- Những nội dung nào cần thảo luận
-
-> **Lưu ý:** Chỉ những công việc đã đạt **Definition of Done** mới được đưa vào Sprint Review.
+- Review the value created during the Sprint  
+- Discuss what has been learned  
+- Adjust future direction based on feedback and new insights  
+- Collaborate on how to create even greater value next  
 
 ---
 
-### 2) Mời đúng stakeholders
+## Preparing for Sprint Review
 
-Dựa trên nội dung review:
+Proper preparation helps ensure the Sprint Review is effective and meaningful.
 
-- Team (thường là **Product Owner**) cần bảo đảm **đúng stakeholders** được mời tham gia
-- Những người tham dự nên là những người có thể:
-  - cung cấp insight
-  - đưa feedback
-  - hỗ trợ định hướng Product Backlog
+### 1) Decide What Will Be Reviewed
 
----
+The Scrum Team should agree on:
 
-### 3) Xác định điều quan trọng cần học tiếp theo
+- Which completed items will be reviewed  
+- Which topics should be discussed  
 
-Một thực hành tốt là Scrum Team nên xác định:
-
-> **"Điều quan trọng tiếp theo mà chúng ta cần học là gì?"**
-
-Sau đó:
-
-- chuẩn bị nội dung demo phù hợp
-- chủ động thu thập feedback liên quan đến mục tiêu học đó
+> **Note:** Only work that has met the **Definition of Done** should be reviewed during Sprint Review.
 
 ---
 
-### 4) Phân công người dẫn dắt từng chủ đề
+### 2) Invite the Right Stakeholders
 
-Với mỗi hạng mục được thảo luận:
+Based on the review topics, the team (often the **Product Owner**) should ensure the **right stakeholders** are invited.
 
-- nên có **một thành viên phụ trách dẫn dắt discussion**
-- người phù hợp nhất thường là **Developer(s)** trực tiếp làm hạng mục đó
+The best participants are those who can:
 
-**Không nên:**
-
-- để **Product Owner dẫn dắt toàn bộ mọi chủ đề**
-
-Vì:
-
-- dễ biến Review thành buổi report một chiều
-- giảm tính tương tác kỹ thuật / sản phẩm
-- stakeholders khó trao đổi sâu với người trực tiếp tạo ra giá trị
+- Provide meaningful feedback  
+- Offer business insight  
+- Help shape future priorities  
+- Contribute to product direction  
 
 ---
 
-### 5) Chọn người facilitation
+### 3) Identify the Next Important Learning
 
-Người điều phối Sprint Review có thể là:
+A strong practice is for the Scrum Team to ask:
 
-- thành viên Scrum Team
-- stakeholder
-- hoặc người ngoài project
+> **"What is the next important thing we need to learn?"**
 
-Thông thường **Product Owner** là người facilitation phù hợp vì:
+Then:
 
-- đại diện tiếng nói của stakeholder trong Sprint
-- hiểu customer language
-- kết nối tốt giữa business và team
+- Prepare discussion points around that topic  
+- Demonstrate relevant work  
+- Intentionally gather feedback that supports learning and decision-making  
 
 ---
 
-## Nội dung chính của Sprint Review
+### 4) Assign Discussion Leaders
 
-Trong buổi review, **Scrum Team + stakeholders** nên cùng nhau:
+For each item discussed:
 
-### Inspect outcome of the Sprint
-- Xem Sprint đã tạo ra những gì
-- Đánh giá Increment có thực sự valuable không
+- Assign a team member to **lead and focus the conversation**  
+- The best person is often the **Developer (or Developers)** who worked directly on that item  
 
-### Discuss progress toward the Product Goal
-- Team đã tiến gần Product Goal đến đâu
-- Có đúng hướng chiến lược không
+**Avoid:**
 
-### Discuss environmental changes
-Thảo luận các thay đổi bên ngoài như:
+- Having the **Product Owner lead every discussion**
 
-- thị trường thay đổi
-- hành vi khách hàng thay đổi
-- phản hồi từ customer
-- đối thủ cạnh tranh
-- công nghệ mới
+Why:
+
+- It can make the review feel like a one-way presentation  
+- Technical discussions become shallow  
+- Stakeholders lose the opportunity to engage directly with the people who created the work  
 
 ---
 
-### Collaborate on what to do next
-Cùng nhau trả lời câu hỏi:
+### 5) Choose a Facilitator
 
-> **"Điều giá trị nhất tiếp theo chúng ta nên làm là gì?"**
+Anyone can facilitate Sprint Review:
 
-Từ đó:
+- A Scrum Team member  
+- A stakeholder  
+- An external facilitator  
 
-- cập nhật **Product Backlog**
-- điều chỉnh **ưu tiên**
-- tối ưu hướng phát triển sản phẩm
+Often, the **Product Owner** is a natural facilitator because they:
+
+- Represent stakeholder interests during the Sprint  
+- Understand customer needs  
+- Speak the language of both business and delivery teams  
+- Can guide productive conversations around value  
 
 ---
 
-## Sprint Review không phải là Demo Meeting
+## What Should Happen During Sprint Review
 
-Sprint Review **không chỉ là demo sản phẩm**, mà là:
+The **Scrum Team and stakeholders** should work together to:
 
-> **Inspect + Feedback + Collaboration + Adaptation**
+### Inspect the Outcome of the Sprint
 
-Công thức:
+- Review what was completed  
+- Evaluate whether the Increment delivers real value  
+- Confirm quality and usability  
 
-**Working Product**  
+---
+
+### Discuss Progress Toward the Product Goal
+
+- Assess how much progress has been made  
+- Validate whether the team is moving in the right direction  
+- Reconfirm strategic alignment  
+
+---
+
+### Discuss Changes in the Environment
+
+Consider external changes such as:
+
+- Market conditions  
+- Customer behavior  
+- Customer feedback  
+- Competitor activity  
+- Technology trends  
+- Regulatory changes  
+
+These factors may influence future priorities.
+
+---
+
+### Collaborate on What to Do Next
+
+The key question is:
+
+> **"What is the most valuable thing to do next?"**
+
+This discussion helps the team:
+
+- Update the **Product Backlog**  
+- Reprioritize work  
+- Refine strategic direction  
+- Maximize future value delivery  
+
+---
+
+## Sprint Review Is More Than a Demo
+
+Sprint Review is **not simply a product demonstration**.
+
+It is a session for:
+
+> **Inspection + Feedback + Collaboration + Adaptation**
+
+Formula:
+
+**Working Increment**  
 + **Stakeholder Feedback**  
 + **Market Insight**  
 + **Collaborative Planning**  
