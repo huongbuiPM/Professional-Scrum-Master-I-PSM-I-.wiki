@@ -14,3 +14,4 @@
 - **Inspect**: progress and the product regularly
 - Be able to **adapt**: the work and processes based on what the team observed.
 
+> > To be noted: Transparency creates trust and enables good decisions.
