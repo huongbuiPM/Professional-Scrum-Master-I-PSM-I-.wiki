@@ -10,8 +10,10 @@
 
 ### Empiricism = Transparency + Inspection + Adaptation.
 
-- **Transparency**: progress and the product being developed
-- **Inspect**: progress and the product regularly
-- Be able to **adapt**: the work and processes based on what the team observed.
+- **Transparency**: progress and the product being developed ------- Làm rõ từng vấn đề
+- **Inspect**: progress and the product regularly ------- kiểm tra/quan sát/đánh giá thường xuyên
+- Be able to **adapt**: the work and processes based on what the team observed. ------- điều chỉnh dựa trên những gì vừa kiểm tra/quan sát/đánh giá được
 
 > > To be noted: Transparency creates trust and enables good decisions.
+
+
